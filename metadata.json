@@ -1,0 +1,7 @@
+{
+  "name": "Copy of UniVox",
+  "description": "A real-time AI translator prototype featuring text, call simulation, and overlay translation demos.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
